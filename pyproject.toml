@@ -22,6 +22,7 @@ pbz2 = "pbz2.cli:app"
 # repotemplates release stamp, set by init.sh and install-template; inert to consumers.
 [tool.repotemplates]
 version = "0.15.0"
+keep = {".github/workflows/test.yml" = "0.21.1"}
 
 [build-system]
 requires = ["hatchling"]
