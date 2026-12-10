@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- `pbz2 --version` and `pbz2 -V` print `pbz2 <version>` on one plain line and exit, before any other option or command is read.
+
 ## [0.2.5] - 2026-11-13
 
 ### Changed
